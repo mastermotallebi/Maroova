@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f2ed"/>
+      <stop offset="100%" stop-color="#ebe4dc"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ded2c4"/>
+      <stop offset="50%" stop-color="#c9b8a5"/>
+      <stop offset="100%" stop-color="#b4a08a"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3c2f29" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="536" rx="140" ry="14" fill="#3c2f29" opacity="0.07"/>
+  <g filter="url(#softShadow)">
+    <!-- Waistband -->
+    <rect x="220" y="74" width="160" height="32" rx="4" fill="#baa792" stroke="#9e8b76" stroke-width="1.5"/>
+    <!-- Belt Loops -->
+    <rect x="242" y="72" width="8" height="36" rx="2" fill="#cdbca8"/>
+    <rect x="350" y="72" width="8" height="36" rx="2" fill="#cdbca8"/>
+    <!-- Straight-Leg Linen Trousers -->
+    <path d="M220 106 L380 106 L392 225 L398 518 L314 518 L302 228 L298 228 L286 518 L202 518 L208 225 Z" fill="url(#sand)" stroke="#9e8b76" stroke-width="1.6"/>
+    <!-- Center Fly & Button -->
+    <line x1="300" y1="106" x2="300" y2="205" stroke="#8f7c68" stroke-width="1.8"/>
+    <circle cx="300" cy="90" r="5" fill="#6d5b4c"/>
+    <!-- Crisp Front Creases -->
+    <line x1="254" y1="126" x2="246" y2="512" stroke="#ffffff" stroke-opacity="0.32" stroke-width="2.5"/>
+    <line x1="346" y1="126" x2="354" y2="512" stroke="#ffffff" stroke-opacity="0.32" stroke-width="2.5"/>
+    <!-- Diagonal Side Pockets -->
+    <path d="M222 118 Q242 152 246 196" stroke="#8f7c68" stroke-width="1.6" fill="none"/>
+    <path d="M378 118 Q358 152 354 196" stroke="#8f7c68" stroke-width="1.6" fill="none"/>
+    <!-- Cuff Hems -->
+    <line x1="202" y1="498" x2="286" y2="498" stroke="#9e8b76" stroke-width="1.5"/>
+    <line x1="314" y1="498" x2="398" y2="498" stroke="#9e8b76" stroke-width="1.5"/>
+  </g>
+</svg>

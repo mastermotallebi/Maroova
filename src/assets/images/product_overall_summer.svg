@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f2ed"/>
+      <stop offset="100%" stop-color="#ebe4dc"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#698273"/>
+      <stop offset="50%" stop-color="#4d6457"/>
+      <stop offset="100%" stop-color="#37493f"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2c352f" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="536" rx="135" ry="14" fill="#3c2f29" opacity="0.07"/>
+  <g filter="url(#softShadow)">
+    <!-- Sleeveless Jumpsuit / Overall -->
+    <path d="M236 86 L256 86 C268 134 332 134 344 86 L364 86 C374 148 372 200 364 238 L384 310 L398 518 L314 518 L302 325 L298 325 L286 518 L202 518 L216 310 L236 238 C228 200 226 148 236 86 Z" fill="url(#sage)" stroke="#2f3f36" stroke-width="1.5"/>
+    <!-- Wrap V-neck detail -->
+    <path d="M256 86 L300 226 L344 86" fill="none" stroke="#2d3e34" stroke-width="2"/>
+    <!-- Tie Waist Belt -->
+    <rect x="230" y="232" width="140" height="22" rx="4" fill="#3d5146" stroke="#2b3a32" stroke-width="1.2"/>
+    <path d="M294 242 C276 258 262 288 264 312 L278 308 C280 286 288 264 300 250 Z" fill="#465c50"/>
+    <path d="M306 242 C324 260 338 290 336 318 L322 314 C320 292 312 266 300 250 Z" fill="#526a5d"/>
+    <rect x="292" y="230" width="16" height="26" rx="4" fill="#314239"/>
+    <!-- Trouser Pleats -->
+    <line x1="258" y1="262" x2="246" y2="512" stroke="#ffffff" stroke-opacity="0.16" stroke-width="3"/>
+    <line x1="342" y1="262" x2="354" y2="512" stroke="#ffffff" stroke-opacity="0.16" stroke-width="3"/>
+  </g>
+</svg>

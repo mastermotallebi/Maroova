@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f2ed"/>
+      <stop offset="100%" stop-color="#ebe4dc"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f4ece2"/>
+      <stop offset="100%" stop-color="#e5d9cc"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3c2f29" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="488" rx="130" ry="14" fill="#3c2f29" opacity="0.06"/>
+  <g filter="url(#softShadow)">
+    <!-- Straps -->
+    <path d="M214 146 L218 228" stroke="#e5d9cc" stroke-width="18" stroke-linecap="round"/>
+    <path d="M386 146 L382 228" stroke="#e5d9cc" stroke-width="18" stroke-linecap="round"/>
+    <!-- Structured Corset Crop Top -->
+    <path d="M198 226 C225 204 275 218 300 236 C325 218 375 204 402 226 L388 416 C354 426 322 444 300 450 C278 444 246 426 212 416 Z" fill="url(#ivory)" stroke="#cabba9" stroke-width="2"/>
+    <!-- Vertical Boning Seams -->
+    <path d="M242 222 L248 424" stroke="#cabba9" stroke-width="2" fill="none"/>
+    <path d="M276 232 L278 442" stroke="#cabba9" stroke-width="1.8" fill="none"/>
+    <path d="M324 232 L322 442" stroke="#cabba9" stroke-width="1.8" fill="none"/>
+    <path d="M358 222 L352 424" stroke="#cabba9" stroke-width="2" fill="none"/>
+    <!-- Subtle Sweetheart Edge Highlight -->
+    <path d="M204 230 C228 210 274 224 300 242 C326 224 372 210 396 230" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.8"/>
+    <!-- Delicate Front Pearl Buttons -->
+    <g fill="#b5a392">
+      <circle cx="300" cy="264" r="4"/>
+      <circle cx="300" cy="300" r="4"/>
+      <circle cx="300" cy="336" r="4"/>
+      <circle cx="300" cy="372" r="4"/>
+      <circle cx="300" cy="408" r="4"/>
+    </g>
+    <!-- Inner Back Lining Depth -->
+    <path d="M214 218 C240 242 360 242 386 218" fill="none" stroke="#cfc1b1" stroke-width="2"/>
+  </g>
+</svg>

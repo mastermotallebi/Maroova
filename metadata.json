@@ -1,0 +1,8 @@
+{
+  "name": "مارووا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی مارووا— فروش آنلاین انواع پوشاک زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
